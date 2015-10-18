@@ -1,5 +1,4 @@
-注：此分类仅供大概参考，没有精雕细琢。有不同意见欢迎评论~
-欢迎参考我的leetcode代码
+
 
 利用堆栈：
 http://oj.leetcode.com/problems/evaluate-reverse-polish-notation/
